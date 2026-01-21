@@ -15,3 +15,8 @@ variable "service_domain" {
   type        = string
   default     = "api-todos"
 }
+
+variable "environment" {
+  description = "Deployment environment dev"
+  type        = string
+}
