@@ -17,6 +17,7 @@ variable "service_domain" {
 }
 
 variable "environment" {
-  description = "Deployment environment dev"
+  description = "Deployment environment"
   type        = string
+  default     = "dev"
 }
